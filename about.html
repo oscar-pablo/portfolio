@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | Oscar Musungu</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .profile-photo-wrapper {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .profile-photo-frame {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      border: 2px solid rgba(126,231,135,0.4);
+      box-shadow: 0 0 0 6px rgba(126,231,135,0.06);
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .profile-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .photo-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+    }
+
+    .photo-fallback svg {
+      width: 48px;
+      height: 48px;
+      fill: var(--faint);
+    }
+
+    .photo-fallback span {
+      font-family: 'Fira Code', monospace;
+      font-size: 10px;
+      color: var(--faint);
+    }
+
+    .photo-label {
+      margin-top: 0.6rem;
+      font-family: 'Fira Code', monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-logo">~/Oscar</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="skills.html">Skills</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <main class="page">
+    <div class="page-header">
+      <p class="section-label">// about me</p>
+      <h2>Who I Am</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Hi! I'm <strong>Oscar Musungu</strong>, an IT student based in Nairobi, Kenya, currently pursuing a <strong>Diploma in Information Communication Technology</strong> at <strong>Kitale National Polytechnic</strong>.</p>
+        <p>I am passionate about technology and software development. I enjoy building things that live on the internet and solving real-world problems through code. I am actively seeking an Employement opportunity to enhance my skills and experience in a professional environment.</p>
+        <p>When I'm not coding, you'll find me exploring new technologies, working on personal projects, or learning something new online.</p>
+        <div class="info-grid">
+          <div class="info-item"><span class="label">Name</span><span>Oscar Musungu</span></div>
+          <div class="info-item"><span class="label">Location</span><span>Nairobi, Kenya</span></div>
+          <div class="info-item"><span class="label">Course</span><span>Diploma in ICT</span></div>
+          <div class="info-item"><span class="label">Institution</span><span>Kitale National Polytechnic</span></div>
+          <div class="info-item"><span class="label">Email</span><span>oscarmmusungu@gmail.com</span></div>
+          <div class="info-item"><span class="label">Status</span><span class="badge">Open to Employement</span></div>
+        </div>
+        <a class="btn btn-primary" href="CV_Attachment.docx" download style="display:inline-block;margin-top:1.5rem">Download CV</a>
+      </div>
+
+      <div class="about-card">
+        <!--
+          ================================================================
+          DEVELOPER: TO SET YOUR PHOTO
+          1. Place your image file in the  assets/  folder
+          2. Update the src below to match your filename
+             Example:  src="assets/my-photo.jpg"
+          3. Save — CSS auto-fits any image size or type.
+          ================================================================
+        -->
+        <div class="profile-photo-wrapper">
+          <div class="profile-photo-frame">
+            <img
+              id="profilePhoto"
+              src="assets/image.jpg"
+              alt="Oscar Musungu"
+            />
+            <div class="photo-fallback" id="photoFallback" style="display:none;">
+              <svg viewBox="0 0 24 24"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+              <span>photo not set</span>
+            </div>
+          </div>
+          <p class="photo-label">// Oscar Musungu</p>
+        </div>
+
+        <div class="code-block">
+          <p><span class="kw">#_ tag _#</span>  {</p>
+          <p>&nbsp;&nbsp;name: <span class="str">"Oscar Musungu"</span>,</p>
+          <p>&nbsp;&nbsp;location: <span class="str">"Nairobi, Kenya"</span>,</p>
+          <p>&nbsp;&nbsp;course: <span class="str">"Diploma in ICT"</span>,</p>
+          <p>&nbsp;&nbsp;seeking: <span class="str">"Employement"</span>,</p>
+          <p>&nbsp;&nbsp;hobbies: [</p>
+          <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"coding"</span>,</p>
+          <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"problem solving"</span>,</p>
+          <p>&nbsp;&nbsp;&nbsp;&nbsp;<span class="str">"learning"</span></p>
+          <p>&nbsp;&nbsp;],</p>
+          <p>&nbsp;&nbsp;available: <span class="kw">true</span></p>
+          <p>};</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>// Built with passion &middot; Nairobi, Kenya &middot; 2025</footer>
+  <script src="main.js"></script>
+  <script>
+    // Show fallback if image fails to load
+    (function() {
+      var img = document.getElementById('profilePhoto');
+      img.onerror = function() {
+        img.style.display = 'none';
+        document.getElementById('photoFallback').style.display = 'flex';
+      };
+    })();
+  </script>
+</body>
+</html>
